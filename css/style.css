@@ -71,7 +71,7 @@ summary {
 
 
 /* =========================================
-   HEADER
+   CABEÇALHO
 ========================================= */
 
 .header {
@@ -130,7 +130,10 @@ summary {
     border-radius: 2px;
 }
 
-/* MENU MOBILE */
+
+/* =========================================
+   MENU PARA CELULARES
+========================================= */
 
 .mobile-menu {
     display: none;
@@ -138,8 +141,8 @@ summary {
 }
 
 .mobile-menu summary {
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -190,7 +193,7 @@ summary {
 
 
 /* =========================================
-   HERO
+   APRESENTAÇÃO
 ========================================= */
 
 .hero {
@@ -292,7 +295,7 @@ summary {
 
 
 /* =========================================
-   SECTION HEADINGS
+   TÍTULOS DAS SEÇÕES
 ========================================= */
 
 .projects-section,
@@ -326,7 +329,7 @@ summary {
 
 
 /* =========================================
-   PROJECT CARDS
+   CARTÕES DE PROJETOS
 ========================================= */
 
 .projects-grid {
@@ -428,15 +431,48 @@ summary {
     font-size: 10px;
 }
 
+
+/* =========================================
+   BOTÃO DO PROJETO
+========================================= */
+
 .project-link {
-    color: var(--primary-hover);
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 18px;
+    color: #ffffff;
+    background: var(--primary);
+    border: 1px solid var(--primary);
+    border-radius: var(--radius-sm);
     font-size: 12px;
-    font-weight: 600;
-    transition: color var(--transition);
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    transition:
+        background var(--transition),
+        border-color var(--transition),
+        transform var(--transition),
+        box-shadow var(--transition);
 }
 
 .project-link:hover {
     color: #ffffff;
+    background: #7746e8;
+    border-color: #7746e8;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(139, 92, 246, 0.2);
+}
+
+.project-link:active {
+    transform: translateY(0);
+}
+
+.project-link span {
+    font-size: 15px;
+    line-height: 1;
 }
 
 .project-placeholder {
@@ -446,7 +482,7 @@ summary {
 
 
 /* =========================================
-   TECHNOLOGIES
+   TECNOLOGIAS
 ========================================= */
 
 .technology-grid {
@@ -482,7 +518,7 @@ summary {
 
 
 /* =========================================
-   ABOUT
+   SOBRE
 ========================================= */
 
 .about-content {
@@ -513,7 +549,7 @@ summary {
 
 
 /* =========================================
-   CONTACT
+   CONTATO
 ========================================= */
 
 .contact-content {
@@ -542,6 +578,7 @@ summary {
 
 .contact-links a {
     min-width: 115px;
+    min-height: 44px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -566,7 +603,7 @@ summary {
 
 
 /* =========================================
-   FOOTER
+   RODAPÉ
 ========================================= */
 
 .footer {
@@ -598,7 +635,7 @@ summary {
 
 
 /* =========================================
-   ACCESSIBILITY
+   ACESSIBILIDADE
 ========================================= */
 
 a:focus-visible,
@@ -613,12 +650,14 @@ summary:focus-visible {
     *::after {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
     }
 }
 
 
 /* =========================================
-   RESPONSIVE - TABLETS
+   RESPONSIVIDADE - TABLETS
 ========================================= */
 
 @media (max-width: 768px) {
@@ -656,7 +695,7 @@ summary:focus-visible {
 
 
 /* =========================================
-   RESPONSIVE - MOBILE
+   RESPONSIVIDADE - CELULARES
 ========================================= */
 
 @media (max-width: 600px) {
@@ -717,6 +756,12 @@ summary:focus-visible {
     .project-bottom {
         align-items: flex-start;
         flex-direction: column;
+    }
+
+    .project-link {
+        width: 100%;
+        min-height: 48px;
+        font-size: 13px;
     }
 
     .contact-links {
