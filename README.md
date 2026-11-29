@@ -1,4 +1,4 @@
-DEVLAB — Produtos Digitais e Experimentos
+## DEVLAB — Produtos Digitais e Experimentos
 
 Um laboratório de criação, aprendizado e desenvolvimento de aplicações, ferramentas e experiências digitais.
 
@@ -55,17 +55,6 @@ O DEVLAB foi desenvolvido utilizando tecnologias fundamentais da Web:
 - Estrutura leve e simples.
 - Atenção à acessibilidade e à experiência de navegação.
 
-📁 Estrutura do projeto
-
-DEVLAB/
-│
-├── index.html
-│
-├── css/
-│   ├── variables.css
-│   └── style.css
-│
-└── README.md
 
 💻 Execução local
 
