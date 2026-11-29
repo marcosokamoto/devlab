@@ -8,7 +8,7 @@ O DEVLAB é um espaço dedicado à transformação de ideias em projetos reais, 
 
 ---
 
-✨ Sobre o projeto
+### ✨ Sobre o projeto
 
 O DEVLAB nasceu com o propósito de reunir projetos digitais desenvolvidos durante minha jornada de aprendizado e evolução na área de desenvolvimento web.
 
@@ -16,9 +16,9 @@ Mais do que um portfólio, é um ambiente para experimentar tecnologias, desenvo
 
 Cada projeto representa uma oportunidade de aprender, construir e evoluir.
 
-🚀 Projetos
+### 🚀 Projetos
 
-ORBIT
+#### ORBIT
 
 Uma plataforma de organização e produtividade desenvolvida para centralizar tarefas, projetos, hábitos e objetivos.
 
@@ -37,7 +37,7 @@ Próximos projetos
 
 Novas ideias e experiências digitais serão adicionadas ao DEVLAB conforme o desenvolvimento de novos projetos.
 
-🛠️ Tecnologias
+### 🛠️ Tecnologias
 
 O DEVLAB foi desenvolvido utilizando tecnologias fundamentais da Web:
 
@@ -45,7 +45,7 @@ O DEVLAB foi desenvolvido utilizando tecnologias fundamentais da Web:
 - CSS3: estilização, identidade visual e responsividade.
 - JavaScript: utilizado quando necessário para adicionar interatividade.
 
-🎨 Características
+### 🎨 Características
 
 - Interface com identidade visual escura.
 - Design minimalista e organizado.
@@ -56,7 +56,7 @@ O DEVLAB foi desenvolvido utilizando tecnologias fundamentais da Web:
 - Atenção à acessibilidade e à experiência de navegação.
 
 
-💻 Execução local
+### 💻 Execução local
 
 Não é necessário instalar dependências ou configurar um ambiente de desenvolvimento complexo.
 
@@ -66,7 +66,7 @@ Não é necessário instalar dependências ou configurar um ambiente de desenvol
 
 Para publicação, o projeto é compatível com GitHub Pages.
 
-🌐 Publicação
+### 🌐 Publicação
 
 O DEVLAB está hospedado no GitHub Pages.
 
@@ -74,7 +74,7 @@ Acesse:
 
 https://marcosokamoto.github.io/devlab/
 
-👨‍💻 Desenvolvedor
+### 👨‍💻 Desenvolvedor
 
 Desenvolvido por Marcos Okamoto.
 
