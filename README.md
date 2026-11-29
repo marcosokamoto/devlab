@@ -1,90 +1,47 @@
-## DEVLAB — Produtos Digitais e Experimentos
+# DEVLAB — Produtos Digitais e Experimentos
 
-Um laboratório de criação, aprendizado e desenvolvimento de aplicações, ferramentas e experiências digitais.
+## Sobre o projeto
 
-O DEVLAB é um espaço dedicado à transformação de ideias em projetos reais, explorando tecnologias web, criatividade e desenvolvimento contínuo.
+O DEVLAB é um espaço dedicado à apresentação de projetos, produtos digitais e experimentos desenvolvidos com tecnologias web.
 
-🌐 Acesse o projeto: https://marcosokamoto.github.io/devlab/
+O objetivo é transformar ideias em experiências digitais, explorar novas possibilidades e compartilhar projetos que representam aprendizado, criatividade e evolução no desenvolvimento web.
 
----
+## Acesse o projeto
 
-### ✨ Sobre o projeto
+🌐 **Site publicado:** [Acessar DEVLAB](https://marcosokamoto.github.io/devlab/)
 
-O DEVLAB nasceu com o propósito de reunir projetos digitais desenvolvidos durante minha jornada de aprendizado e evolução na área de desenvolvimento web.
+## Projeto em destaque
 
-Mais do que um portfólio, é um ambiente para experimentar tecnologias, desenvolver soluções e colocar conhecimentos em prática.
+### ORBIT — Organização e Produtividade
 
-Cada projeto representa uma oportunidade de aprender, construir e evoluir.
+Plataforma de organização pessoal desenvolvida para reunir recursos de produtividade em uma interface intuitiva e moderna.
 
-### 🚀 Projetos
+- **Acesso:** [ORBIT](https://marcosokamoto.github.io/orbit/)
+- **Código-fonte:** [Repositório no GitHub](https://github.com/marcosokamoto/orbit)
 
-#### ORBIT
+## Tecnologias utilizadas
 
-Uma plataforma de organização e produtividade desenvolvida para centralizar tarefas, projetos, hábitos e objetivos.
+O DEVLAB foi desenvolvido utilizando tecnologias fundamentais da web:
 
-Tecnologias utilizadas:
+- **HTML5:** estruturação semântica do conteúdo.
+- **CSS3:** estilização, identidade visual e responsividade.
+- **JavaScript:** utilizado quando necessário para funcionalidades e interações.
 
-- HTML5
-- CSS3
-- JavaScript
+## Características
 
-Acessos:
+- Design minimalista com identidade visual própria.
+- Interface responsiva para diferentes dispositivos.
+- Tema escuro com detalhes em violeta.
+- Navegação simples entre as seções.
+- Apresentação de projetos digitais.
+- Links para plataformas e canais de contato.
+- Estrutura leve, sem dependências de bibliotecas ou frameworks externos.
 
-- "Acessar aplicação ORBIT" (https://marcosokamoto.github.io/orbit/)
-- "Ver código-fonte no GitHub" (https://github.com/marcosokamoto/orbit)
+## Execução local
 
-Próximos projetos
+Para visualizar o projeto em seu computador:
 
-Novas ideias e experiências digitais serão adicionadas ao DEVLAB conforme o desenvolvimento de novos projetos.
+1. Faça o clone deste repositório:
 
-### 🛠️ Tecnologias
-
-O DEVLAB foi desenvolvido utilizando tecnologias fundamentais da Web:
-
-- HTML5: estruturação semântica do conteúdo.
-- CSS3: estilização, identidade visual e responsividade.
-- JavaScript: utilizado quando necessário para adicionar interatividade.
-
-### 🎨 Características
-
-- Interface com identidade visual escura.
-- Design minimalista e organizado.
-- Layout responsivo para computadores, tablets e celulares.
-- Navegação por seções.
-- Menu adaptado para dispositivos móveis.
-- Estrutura leve e simples.
-- Atenção à acessibilidade e à experiência de navegação.
-
-
-### 💻 Execução local
-
-Não é necessário instalar dependências ou configurar um ambiente de desenvolvimento complexo.
-
-1. Faça o download ou clone este repositório.
-2. Abra a pasta do projeto.
-3. Abra o arquivo "index.html" no navegador.
-
-Para publicação, o projeto é compatível com GitHub Pages.
-
-### 🌐 Publicação
-
-O DEVLAB está hospedado no GitHub Pages.
-
-Acesse:
-
-https://marcosokamoto.github.io/devlab/
-
-### 👨‍💻 Desenvolvedor
-
-Desenvolvido por Marcos Okamoto.
-
-- "GitHub" (https://github.com/marcosokamoto)
-- "Dev.to" (https://dev.to/marcosdevx)
-- "LinkedIn" (https://www.linkedin.com/)
-
----
-
-<p align="center">
-  <strong>DEVLAB</strong><br>
-  Construindo. Aprendendo. Evoluindo.
-</p>
+   ```bash
+   git clone https://github.com/marcosokamoto/devlab.git
