@@ -1,0 +1,37 @@
+
+:root {
+    /* BACKGROUNDS */
+    --bg-primary: #0b0d12;
+    --bg-secondary: #11141c;
+    --bg-card: #131722;
+    --bg-hover: #1c2230;
+
+    /* BRAND */
+    --primary: #8b5cf6;
+    --primary-hover: #a78bfa;
+    --primary-soft: rgba(139, 92, 246, 0.12);
+
+    /* TEXT */
+    --text-primary: #f1f3f9;
+    --text-secondary: #969daf;
+    --text-muted: #626a7b;
+
+    /* STATUS */
+    --success: #22c55e;
+    --warning: #f59e0b;
+
+    /* BORDERS */
+    --border-color: #252b38;
+
+    /* LAYOUT */
+    --container-width: 1120px;
+    --header-height: 76px;
+
+    /* RADIUS */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+
+    /* EFFECTS */
+    --transition: 0.2s ease;
+}
