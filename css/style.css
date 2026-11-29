@@ -340,7 +340,7 @@ summary {
 
 .project-card {
     min-width: 0;
-    min-height: 255px;
+    min-height: 290px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -409,10 +409,9 @@ summary {
 
 .project-bottom {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
     padding-top: 18px;
     border-top: 1px solid var(--border-color);
 }
@@ -433,16 +432,24 @@ summary {
 
 
 /* =========================================
-   BOTÃO DO PROJETO
+   AÇÕES DOS PROJETOS
 ========================================= */
+
+.project-actions {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
 
 .project-link {
     min-height: 44px;
     display: inline-flex;
+    flex: 1;
     align-items: center;
     justify-content: center;
     gap: 10px;
-    padding: 0 18px;
+    padding: 0 15px;
     color: #ffffff;
     background: var(--primary);
     border: 1px solid var(--primary);
@@ -452,6 +459,7 @@ summary {
     text-align: center;
     white-space: nowrap;
     transition:
+        color var(--transition),
         background var(--transition),
         border-color var(--transition),
         transform var(--transition),
@@ -475,9 +483,17 @@ summary {
     line-height: 1;
 }
 
-.project-placeholder {
-    color: var(--text-muted);
-    font-size: 11px;
+.project-link-secondary {
+    color: var(--text-primary);
+    background: transparent;
+    border-color: var(--border-color);
+}
+
+.project-link-secondary:hover {
+    color: var(--text-primary);
+    background: var(--bg-hover);
+    border-color: var(--primary);
+    box-shadow: none;
 }
 
 
@@ -754,13 +770,17 @@ summary:focus-visible {
     }
 
     .project-bottom {
-        align-items: flex-start;
+        align-items: stretch;
+    }
+
+    .project-actions {
         flex-direction: column;
     }
 
     .project-link {
         width: 100%;
         min-height: 48px;
+        flex: auto;
         font-size: 13px;
     }
 
