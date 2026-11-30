@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,6 +16,7 @@
     <link rel="icon" href="data:,">
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/theme.js" defer></script>
 </head>
 
 <body>
@@ -28,22 +29,6 @@
                 DEVLAB<span>.</span>
             </a>
 
-            <details class="mobile-menu">
-                <summary aria-label="Abrir menu de navegação">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </summary>
-
-                <nav class="mobile-navigation" aria-label="Navegação móvel">
-                    <a href="#inicio">Início</a>
-                    <a href="#projetos">Projetos</a>
-                    <a href="#tecnologias">Tecnologias</a>
-                    <a href="#sobre">Sobre</a>
-                    <a href="#contato">Contato</a>
-                </nav>
-            </details>
-
             <nav class="desktop-navigation" aria-label="Navegação principal">
                 <a href="#inicio" class="nav-link active">Início</a>
                 <a href="#projetos" class="nav-link">Projetos</a>
@@ -51,6 +36,36 @@
                 <a href="#sobre" class="nav-link">Sobre</a>
                 <a href="#contato" class="nav-link">Contato</a>
             </nav>
+
+            <div class="header-actions">
+
+                <button
+                    class="theme-toggle"
+                    id="theme-toggle"
+                    type="button"
+                    aria-label="Ativar tema claro"
+                    title="Ativar tema claro"
+                >
+                    <span class="theme-icon" aria-hidden="true">☀</span>
+                </button>
+
+                <details class="mobile-menu">
+                    <summary aria-label="Abrir menu de navegação">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </summary>
+
+                    <nav class="mobile-navigation" aria-label="Navegação móvel">
+                        <a href="#inicio">Início</a>
+                        <a href="#projetos">Projetos</a>
+                        <a href="#tecnologias">Tecnologias</a>
+                        <a href="#sobre">Sobre</a>
+                        <a href="#contato">Contato</a>
+                    </nav>
+                </details>
+
+            </div>
 
         </div>
     </header>
