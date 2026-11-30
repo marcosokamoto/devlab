@@ -22,6 +22,9 @@ body {
     font-size: 15px;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+    transition:
+        background-color var(--transition),
+        color var(--transition);
 }
 
 a {
@@ -32,6 +35,10 @@ a {
 button,
 summary {
     font: inherit;
+}
+
+button {
+    color: inherit;
 }
 
 ::selection {
@@ -79,9 +86,13 @@ summary {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(11, 13, 18, 0.96);
+    background: var(--header-bg);
     border-bottom: 1px solid var(--border-color);
     backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition:
+        background-color var(--transition),
+        border-color var(--transition);
 }
 
 .header-content {
@@ -89,9 +100,11 @@ summary {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 24px;
 }
 
 .logo {
+    flex-shrink: 0;
     font-size: 23px;
     font-weight: 800;
     letter-spacing: -1px;
@@ -101,6 +114,7 @@ summary {
     display: flex;
     align-items: center;
     gap: 34px;
+    margin-left: auto;
 }
 
 .nav-link {
@@ -130,6 +144,48 @@ summary {
     border-radius: 2px;
 }
 
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+/* =========================================
+   BOTÃO DE TEMA
+========================================= */
+
+.theme-toggle {
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--text-primary);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition:
+        color var(--transition),
+        background-color var(--transition),
+        border-color var(--transition),
+        transform var(--transition);
+}
+
+.theme-toggle:hover {
+    color: var(--primary-hover);
+    background: var(--bg-hover);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.theme-icon {
+    font-size: 20px;
+    line-height: 1;
+}
+
 
 /* =========================================
    MENU PARA CELULARES
@@ -152,6 +208,7 @@ summary {
     list-style: none;
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
+    transition: border-color var(--transition);
 }
 
 .mobile-menu summary::-webkit-details-marker {
@@ -176,7 +233,7 @@ summary {
     background: var(--bg-secondary);
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 12px 30px var(--shadow-color);
 }
 
 .mobile-navigation a {
@@ -184,6 +241,9 @@ summary {
     color: var(--text-secondary);
     font-size: 14px;
     border-radius: var(--radius-sm);
+    transition:
+        color var(--transition),
+        background-color var(--transition);
 }
 
 .mobile-navigation a:hover {
@@ -267,7 +327,7 @@ summary {
 }
 
 .button-primary:hover {
-    background: #7746e8;
+    background: var(--primary-button-hover);
 }
 
 .button-secondary {
@@ -277,7 +337,7 @@ summary {
 
 .button-secondary:hover {
     background: var(--bg-hover);
-    border-color: #41495b;
+    border-color: var(--border-strong);
 }
 
 .hero-footer {
@@ -349,6 +409,7 @@ summary {
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
     transition:
+        background-color var(--transition),
         border-color var(--transition),
         transform var(--transition);
 }
@@ -468,8 +529,8 @@ summary {
 
 .project-link:hover {
     color: #ffffff;
-    background: #7746e8;
-    border-color: #7746e8;
+    background: var(--primary-button-hover);
+    border-color: var(--primary-button-hover);
     transform: translateY(-2px);
     box-shadow: 0 5px 18px rgba(139, 92, 246, 0.2);
 }
@@ -512,6 +573,9 @@ summary {
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
     background: var(--bg-card);
+    transition:
+        background-color var(--transition),
+        border-color var(--transition);
 }
 
 .technology-number {
@@ -625,6 +689,9 @@ summary {
 .footer {
     border-top: 1px solid var(--border-color);
     background: var(--bg-secondary);
+    transition:
+        background-color var(--transition),
+        border-color var(--transition);
 }
 
 .footer-content {
@@ -655,6 +722,7 @@ summary {
 ========================================= */
 
 a:focus-visible,
+button:focus-visible,
 summary:focus-visible {
     outline: 2px solid var(--primary-hover);
     outline-offset: 4px;
@@ -688,6 +756,10 @@ summary:focus-visible {
 
     .nav-link {
         font-size: 12px;
+    }
+
+    .header-content {
+        gap: 14px;
     }
 
     .section-heading {
@@ -730,6 +802,15 @@ summary:focus-visible {
 
     .mobile-menu {
         display: block;
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+
+    .theme-toggle {
+        width: 42px;
+        height: 42px;
     }
 
     .hero {

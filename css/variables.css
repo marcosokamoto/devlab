@@ -1,20 +1,28 @@
 
+/* =========================================
+   TEMA ESCURO - PADRÃO
+========================================= */
+
 :root {
+    color-scheme: dark;
+
     /* BACKGROUNDS */
     --bg-primary: #0b0d12;
     --bg-secondary: #11141c;
     --bg-card: #131722;
     --bg-hover: #1c2230;
+    --header-bg: rgba(11, 13, 18, 0.96);
 
     /* BRAND */
     --primary: #8b5cf6;
     --primary-hover: #a78bfa;
+    --primary-button-hover: #7746e8;
     --primary-soft: rgba(139, 92, 246, 0.12);
 
     /* TEXT */
     --text-primary: #f1f3f9;
     --text-secondary: #969daf;
-    --text-muted: #626a7b;
+    --text-muted: #858da0;
 
     /* STATUS */
     --success: #22c55e;
@@ -22,6 +30,11 @@
 
     /* BORDERS */
     --border-color: #252b38;
+    --border-strong: #41495b;
+
+    /* EFFECTS */
+    --shadow-color: rgba(0, 0, 0, 0.3);
+    --header-shadow: rgba(0, 0, 0, 0.15);
 
     /* LAYOUT */
     --container-width: 1120px;
@@ -32,6 +45,45 @@
     --radius-md: 10px;
     --radius-lg: 16px;
 
-    /* EFFECTS */
+    /* TRANSITIONS */
     --transition: 0.2s ease;
+}
+
+
+/* =========================================
+   TEMA CLARO
+========================================= */
+
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    /* BACKGROUNDS */
+    --bg-primary: #f7f7fb;
+    --bg-secondary: #ffffff;
+    --bg-card: #ffffff;
+    --bg-hover: #f0edf8;
+    --header-bg: rgba(255, 255, 255, 0.96);
+
+    /* BRAND */
+    --primary: #7041c7;
+    --primary-hover: #6336b5;
+    --primary-button-hover: #6033b3;
+    --primary-soft: rgba(112, 65, 199, 0.09);
+
+    /* TEXT */
+    --text-primary: #202033;
+    --text-secondary: #5f6072;
+    --text-muted: #737487;
+
+    /* STATUS */
+    --success: #168447;
+    --warning: #a96508;
+
+    /* BORDERS */
+    --border-color: #e5e2ed;
+    --border-strong: #c9c2d8;
+
+    /* EFFECTS */
+    --shadow-color: rgba(32, 25, 55, 0.12);
+    --header-shadow: rgba(32, 25, 55, 0.06);
 }
