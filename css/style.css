@@ -1,6 +1,5 @@
-
 /* =========================================
-   RESET
+RESET
 ========================================= */
 
 * {
@@ -17,11 +16,11 @@ html {
 body {
     background: var(--bg-primary);
     color: var(--text-primary);
-    font-family: -apple-system, BlinkMacSystemFont,
-        "Segoe UI", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     font-size: 15px;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+
     transition:
         background-color var(--transition),
         color var(--transition);
@@ -46,9 +45,37 @@ button {
     color: #ffffff;
 }
 
+:focus-visible {
+    outline: 3px solid var(--primary-hover);
+    outline-offset: 4px;
+}
 
 /* =========================================
-   BASE
+ATALHO DE ACESSIBILIDADE
+========================================= */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    z-index: 200;
+
+    padding: 12px 18px;
+
+    color: #ffffff;
+    background: var(--primary-button-hover);
+
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 15px;
+}
+
+/* =========================================
+BASE
 ========================================= */
 
 .container {
@@ -64,7 +91,9 @@ button {
     display: inline-flex;
     align-items: center;
     gap: 9px;
+
     color: var(--primary-hover);
+
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.7px;
@@ -76,9 +105,8 @@ button {
     color: var(--primary-hover);
 }
 
-
 /* =========================================
-   CABEÇALHO
+CABEÇALHO
 ========================================= */
 
 .header {
@@ -86,10 +114,13 @@ button {
     position: sticky;
     top: 0;
     z-index: 100;
+
     background: var(--header-bg);
     border-bottom: 1px solid var(--border-color);
+
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
+
     transition:
         background-color var(--transition),
         border-color var(--transition);
@@ -97,6 +128,7 @@ button {
 
 .header-content {
     height: 100%;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -105,6 +137,7 @@ button {
 
 .logo {
     flex-shrink: 0;
+
     font-size: 23px;
     font-weight: 800;
     letter-spacing: -1px;
@@ -114,13 +147,16 @@ button {
     display: flex;
     align-items: center;
     gap: 34px;
+
     margin-left: auto;
 }
 
 .nav-link {
     color: var(--text-secondary);
+
     font-size: 13px;
     font-weight: 500;
+
     transition: color var(--transition);
 }
 
@@ -135,11 +171,14 @@ button {
 
 .nav-link.active::after {
     content: "";
+
     position: absolute;
     left: 0;
     right: 0;
     bottom: -12px;
+
     height: 2px;
+
     background: var(--primary);
     border-radius: 2px;
 }
@@ -150,23 +189,27 @@ button {
     gap: 12px;
 }
 
-
 /* =========================================
-   BOTÃO DE TEMA
+BOTÃO DE TEMA
 ========================================= */
 
 .theme-toggle {
     width: 42px;
     height: 42px;
+
     display: inline-flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
+
     color: var(--text-primary);
     background: var(--bg-card);
+
     border: 1px solid var(--border-color);
     border-radius: var(--radius-sm);
+
     cursor: pointer;
+
     transition:
         color var(--transition),
         background-color var(--transition),
@@ -178,6 +221,7 @@ button {
     color: var(--primary-hover);
     background: var(--bg-hover);
     border-color: var(--primary);
+
     transform: translateY(-2px);
 }
 
@@ -186,9 +230,8 @@ button {
     line-height: 1;
 }
 
-
 /* =========================================
-   MENU PARA CELULARES
+MENU PARA CELULARES
 ========================================= */
 
 .mobile-menu {
@@ -199,15 +242,19 @@ button {
 .mobile-menu summary {
     width: 44px;
     height: 44px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 5px;
+
     cursor: pointer;
     list-style: none;
+
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
+
     transition: border-color var(--transition);
 }
 
@@ -218,6 +265,7 @@ button {
 .mobile-menu summary span {
     width: 17px;
     height: 2px;
+
     background: var(--text-primary);
     border-radius: 2px;
 }
@@ -226,21 +274,31 @@ button {
     position: absolute;
     top: 51px;
     right: 0;
+
     width: 210px;
+
     display: flex;
     flex-direction: column;
+
     padding: 10px;
+
     background: var(--bg-secondary);
+
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
+
     box-shadow: 0 12px 30px var(--shadow-color);
 }
 
 .mobile-navigation a {
     padding: 11px 12px;
+
     color: var(--text-secondary);
+
     font-size: 14px;
+
     border-radius: var(--radius-sm);
+
     transition:
         color var(--transition),
         background-color var(--transition);
@@ -251,15 +309,16 @@ button {
     background: var(--bg-hover);
 }
 
-
 /* =========================================
-   APRESENTAÇÃO
+APRESENTAÇÃO
 ========================================= */
 
 .hero {
     min-height: 510px;
+
     display: flex;
     align-items: center;
+
     padding-top: 95px;
     padding-bottom: 65px;
 }
@@ -271,14 +330,18 @@ button {
 .status-dot {
     width: 7px;
     height: 7px;
+
     background: var(--success);
     border-radius: 50%;
+
     box-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
 }
 
 .hero h1 {
     max-width: 740px;
+
     margin-top: 26px;
+
     font-size: clamp(38px, 6vw, 65px);
     line-height: 1.12;
     letter-spacing: -2.8px;
@@ -287,8 +350,11 @@ button {
 
 .hero-description {
     max-width: 550px;
+
     margin-top: 24px;
+
     color: var(--text-secondary);
+
     font-size: 16px;
     line-height: 1.8;
 }
@@ -298,19 +364,25 @@ button {
     align-items: center;
     flex-wrap: wrap;
     gap: 14px;
+
     margin-top: 34px;
 }
 
 .button {
     min-height: 45px;
+
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 12px;
+
     padding: 0 19px;
+
     border-radius: var(--radius-sm);
+
     font-size: 13px;
     font-weight: 600;
+
     transition:
         background var(--transition),
         border-color var(--transition),
@@ -344,18 +416,21 @@ button {
     display: flex;
     justify-content: space-between;
     gap: 15px;
+
     margin-top: 90px;
     padding-top: 20px;
+
     border-top: 1px solid var(--border-color);
+
     color: var(--text-muted);
+
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.3px;
 }
 
-
 /* =========================================
-   TÍTULOS DAS SEÇÕES
+TÍTULOS DAS SEÇÕES
 ========================================= */
 
 .projects-section,
@@ -368,6 +443,7 @@ button {
     align-items: flex-end;
     justify-content: space-between;
     gap: 30px;
+
     margin-bottom: 40px;
 }
 
@@ -375,6 +451,7 @@ button {
 .about-content h2,
 .contact-content h2 {
     margin-top: 12px;
+
     font-size: clamp(27px, 4vw, 36px);
     line-height: 1.2;
     letter-spacing: -1.2px;
@@ -382,32 +459,40 @@ button {
 
 .section-heading > p {
     max-width: 390px;
+
     color: var(--text-secondary);
+
     font-size: 13px;
     line-height: 1.8;
 }
 
-
 /* =========================================
-   CARTÕES DE PROJETOS
+CARTÕES DE PROJETOS
 ========================================= */
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+
     gap: 20px;
 }
 
 .project-card {
     min-width: 0;
-    min-height: 290px;
+    min-height: 330px;
+
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+
     padding: 25px;
+
     background: var(--bg-card);
+
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
+
     transition:
         background-color var(--transition),
         border-color var(--transition),
@@ -429,6 +514,7 @@ button {
 
 .project-category {
     color: var(--text-muted);
+
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -436,7 +522,9 @@ button {
 
 .project-status {
     padding: 4px 9px;
+
     border-radius: 20px;
+
     font-size: 10px;
     font-weight: 600;
 }
@@ -462,8 +550,11 @@ button {
 
 .project-content p {
     max-width: 420px;
+
     margin-top: 10px;
+
     color: var(--text-secondary);
+
     font-size: 13px;
     line-height: 1.8;
 }
@@ -473,7 +564,9 @@ button {
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
+
     padding-top: 18px;
+
     border-top: 1px solid var(--border-color);
 }
 
@@ -485,19 +578,22 @@ button {
 
 .technology-list span {
     padding: 4px 8px;
+
     color: var(--text-secondary);
     background: var(--bg-hover);
+
     border-radius: 4px;
+
     font-size: 10px;
 }
 
-
 /* =========================================
-   AÇÕES DOS PROJETOS
+AÇÕES DOS PROJETOS
 ========================================= */
 
 .project-actions {
     width: 100%;
+
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
@@ -505,20 +601,26 @@ button {
 
 .project-link {
     min-height: 44px;
+
     display: inline-flex;
     flex: 1;
     align-items: center;
     justify-content: center;
     gap: 10px;
+
     padding: 0 15px;
+
     color: #ffffff;
     background: var(--primary);
+
     border: 1px solid var(--primary);
     border-radius: var(--radius-sm);
+
     font-size: 12px;
     font-weight: 700;
     text-align: center;
     white-space: nowrap;
+
     transition:
         color var(--transition),
         background var(--transition),
@@ -531,7 +633,9 @@ button {
     color: #ffffff;
     background: var(--primary-button-hover);
     border-color: var(--primary-button-hover);
+
     transform: translateY(-2px);
+
     box-shadow: 0 5px 18px rgba(139, 92, 246, 0.2);
 }
 
@@ -557,22 +661,25 @@ button {
     box-shadow: none;
 }
 
-
 /* =========================================
-   TECNOLOGIAS
+TECNOLOGIAS
 ========================================= */
 
 .technology-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
+
     gap: 18px;
 }
 
 .technology-card {
     padding: 25px;
+
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
+
     background: var(--bg-card);
+
     transition:
         background-color var(--transition),
         border-color var(--transition);
@@ -580,6 +687,7 @@ button {
 
 .technology-number {
     color: var(--primary-hover);
+
     font-size: 11px;
     font-weight: 700;
 }
@@ -591,14 +699,15 @@ button {
 
 .technology-card p {
     margin-top: 9px;
+
     color: var(--text-secondary);
+
     font-size: 13px;
     line-height: 1.8;
 }
 
-
 /* =========================================
-   SOBRE
+SOBRE
 ========================================= */
 
 .about-content {
@@ -612,24 +721,29 @@ button {
 
 .about-content p {
     max-width: 620px;
+
     margin-top: 22px;
+
     color: var(--text-secondary);
+
     font-size: 14px;
     line-height: 1.9;
 }
 
 .about-signature {
     display: inline-block;
+
     margin-top: 30px;
+
     color: var(--primary-hover);
+
     font-size: 12px;
     font-weight: 600;
     letter-spacing: 0.4px;
 }
 
-
 /* =========================================
-   CONTATO
+CONTATO
 ========================================= */
 
 .contact-content {
@@ -643,8 +757,11 @@ button {
 
 .contact-content > p {
     max-width: 480px;
+
     margin-top: 18px;
+
     color: var(--text-secondary);
+
     font-size: 14px;
     line-height: 1.8;
 }
@@ -653,22 +770,29 @@ button {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
+
     margin-top: 30px;
 }
 
 .contact-links a {
     min-width: 115px;
     min-height: 44px;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 16px;
+
     padding: 12px 15px;
+
     border: 1px solid var(--border-color);
     border-radius: var(--radius-sm);
+
     color: var(--text-secondary);
+
     font-size: 12px;
     font-weight: 600;
+
     transition:
         color var(--transition),
         border-color var(--transition),
@@ -681,14 +805,15 @@ button {
     background: var(--primary-soft);
 }
 
-
 /* =========================================
-   RODAPÉ
+RODAPÉ
 ========================================= */
 
 .footer {
     border-top: 1px solid var(--border-color);
+
     background: var(--bg-secondary);
+
     transition:
         background-color var(--transition),
         border-color var(--transition);
@@ -696,6 +821,7 @@ button {
 
 .footer-content {
     min-height: 90px;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -716,17 +842,9 @@ button {
     white-space: nowrap;
 }
 
-
 /* =========================================
-   ACESSIBILIDADE
+ACESSIBILIDADE
 ========================================= */
-
-a:focus-visible,
-button:focus-visible,
-summary:focus-visible {
-    outline: 2px solid var(--primary-hover);
-    outline-offset: 4px;
-}
 
 @media (prefers-reduced-motion: reduce) {
     *,
@@ -739,15 +857,13 @@ summary:focus-visible {
     }
 }
 
-
 /* =========================================
-   RESPONSIVIDADE - TABLETS
+RESPONSIVIDADE - TELAS INTERMEDIÁRIAS
 ========================================= */
 
-@media (max-width: 768px) {
-
-    .section {
-        padding: 75px 0;
+@media (max-width: 980px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .desktop-navigation {
@@ -761,14 +877,20 @@ summary:focus-visible {
     .header-content {
         gap: 14px;
     }
+}
+
+/* =========================================
+RESPONSIVIDADE - TABLETS
+========================================= */
+
+@media (max-width: 768px) {
+    .section {
+        padding: 75px 0;
+    }
 
     .section-heading {
         align-items: flex-start;
         flex-direction: column;
-    }
-
-    .projects-grid {
-        grid-template-columns: 1fr;
     }
 
     .hero {
@@ -781,13 +903,11 @@ summary:focus-visible {
     }
 }
 
-
 /* =========================================
-   RESPONSIVIDADE - CELULARES
+RESPONSIVIDADE - CELULARES
 ========================================= */
 
 @media (max-width: 600px) {
-
     .container {
         width: min(100% - 36px, var(--container-width));
     }
@@ -842,6 +962,10 @@ summary:focus-visible {
         margin-top: 65px;
     }
 
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
     .technology-grid {
         grid-template-columns: 1fr;
     }
@@ -876,8 +1000,13 @@ summary:focus-visible {
     .footer-content {
         padding-top: 25px;
         padding-bottom: 25px;
+
         align-items: flex-start;
         flex-direction: column;
         gap: 12px;
+    }
+
+    .copyright {
+        white-space: normal;
     }
 }
