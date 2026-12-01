@@ -1,21 +1,12 @@
-/* =========================================
-ALTERNÂNCIA DE TEMA - DEVLAB
-========================================= */
 
 (() => {
     "use strict";
 
     const themeButton = document.querySelector("#theme-toggle");
-
     const themeIcon = themeButton?.querySelector(".theme-icon");
+    const themeColor = document.querySelector('meta[name="theme-color"]');
 
-    const themeColor = document.querySelector(
-        'meta[name="theme-color"]'
-    );
-
-    if (!themeButton || !themeIcon) {
-        return;
-    }
+    if (!themeButton || !themeIcon) return;
 
     const themes = {
         dark: {
@@ -23,7 +14,6 @@ ALTERNÂNCIA DE TEMA - DEVLAB
             label: "Ativar tema claro",
             color: "#0b0d12"
         },
-
         light: {
             icon: "☾",
             label: "Ativar tema escuro",
@@ -53,14 +43,10 @@ ALTERNÂNCIA DE TEMA - DEVLAB
 
     themeButton.addEventListener("click", () => {
         const currentTheme = document.documentElement.dataset.theme;
-
-        const nextTheme = currentTheme === "dark"
-            ? "light"
-            : "dark";
+        const nextTheme = currentTheme === "dark" ? "light" : "dark";
 
         applyTheme(nextTheme);
     });
 
     applyTheme(document.documentElement.dataset.theme || "dark");
-
 })();
