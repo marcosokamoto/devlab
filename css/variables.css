@@ -1,67 +1,102 @@
+/* ========================================
+   DEVLAB — VARIÁVEIS DE TEMA
+   Identidade visual alinhada ao portfólio
+   ======================================== */
 
 :root {
     color-scheme: dark;
 
-    --bg-primary: #0b0d12;
-    --bg-secondary: #11141c;
-    --bg-card: #131722;
-    --bg-hover: #1c2230;
+    /* Superfícies */
+    --bg-primary: #0b1014;
+    --bg-secondary: #111a20;
+    --bg-card: #17232b;
+    --bg-hover: #1d2b34;
 
-    --header-bg: rgba(11, 13, 18, 0.96);
+    /* Cabeçalho */
+    --header-bg: rgba(11, 16, 20, 0.96);
 
-    --primary: #8b5cf6;
-    --primary-hover: #a78bfa;
-    --primary-button-hover: #7746e8;
-    --primary-soft: rgba(139, 92, 246, 0.12);
+    /* Cores de destaque */
+    --primary: #65d6c4;
+    --primary-hover: #8ae4d6;
+    --primary-soft: rgba(101, 214, 196, 0.12);
 
-    --text-primary: #f1f3f9;
-    --text-secondary: #969daf;
-    --text-muted: #858da0;
+    /* Botões — tema escuro */
+    --button-bg: #32b8a5;
+    --button-hover: #65d6c4;
+    --button-text: #071411;
+    --primary-button-hover: #65d6c4;
 
+    /* Textos */
+    --text-primary: #f1f5f7;
+    --text-secondary: #c0cbd1;
+    --text-muted: #9aaab3;
+
+    /* Estados */
     --success: #22c55e;
     --warning: #f59e0b;
 
-    --border-color: #252b38;
-    --border-strong: #41495b;
+    /* Bordas */
+    --border-color: #2a3942;
+    --border-strong: #40535d;
 
+    /* Sombras */
     --shadow-color: rgba(0, 0, 0, 0.3);
     --header-shadow: rgba(0, 0, 0, 0.15);
 
+    /* Estrutura */
     --container-width: 1120px;
     --header-height: 76px;
 
+    /* Cantos */
     --radius-sm: 6px;
     --radius-md: 10px;
     --radius-lg: 16px;
 
+    /* Transições */
     --transition: 0.2s ease;
 }
+
+/* ========================================
+   TEMA CLARO
+   ======================================== */
 
 :root[data-theme="light"] {
     color-scheme: light;
 
-    --bg-primary: #f7f7fb;
+    /* Superfícies */
+    --bg-primary: #f5f7f8;
     --bg-secondary: #ffffff;
     --bg-card: #ffffff;
-    --bg-hover: #f0edf8;
+    --bg-hover: #e7efef;
 
+    /* Cabeçalho */
     --header-bg: rgba(255, 255, 255, 0.96);
 
-    --primary: #7041c7;
-    --primary-hover: #6336b5;
-    --primary-button-hover: #6033b3;
-    --primary-soft: rgba(112, 65, 199, 0.09);
+    /* Cores de destaque */
+    --primary: #087f70;
+    --primary-hover: #066b5e;
+    --primary-soft: rgba(8, 127, 112, 0.09);
 
-    --text-primary: #202033;
-    --text-secondary: #5f6072;
-    --text-muted: #737487;
+    /* Botões — tema claro */
+    --button-bg: #087f70;
+    --button-hover: #066b5e;
+    --button-text: #ffffff;
+    --primary-button-hover: #066b5e;
 
+    /* Textos */
+    --text-primary: #182329;
+    --text-secondary: #394950;
+    --text-muted: #52646d;
+
+    /* Estados */
     --success: #168447;
     --warning: #a96508;
 
-    --border-color: #e5e2ed;
-    --border-strong: #c9c2d8;
+    /* Bordas */
+    --border-color: #d5dfe2;
+    --border-strong: #b9c9ce;
 
-    --shadow-color: rgba(32, 25, 55, 0.12);
-    --header-shadow: rgba(32, 25, 55, 0.06);
+    /* Sombras */
+    --shadow-color: rgba(24, 35, 41, 0.12);
+    --header-shadow: rgba(24, 35, 41, 0.06);
 }
